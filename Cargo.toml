@@ -1,0 +1,15 @@
+[package]
+name = "reality-sni-tester"
+version = "0.2.0"
+edition = "2021"
+
+[[bin]]
+name = "reality-sni-tester"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.28"
+crossterm = "0.28"
+
+[profile.release]
+opt-level = 2

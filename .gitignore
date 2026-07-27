@@ -1,0 +1,15 @@
+# filename: .gitignore
+
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# editor/OS cruft
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# test output
+results.csv
+*.csv

@@ -1,0 +1,6 @@
+# filename: sni_list.txt
+# one domain per line, lines starting with # are ignored
+# mix of common + lesser-used domains -- the common ones (samsung, microsoft,
+# apple, amazon) are the most-copied Reality SNI configs online, which makes
+# them more likely to get specifically targeted/rate-limited by DPI over time.
+# less popular but still legit, TLS1.3-capable sites can fly under that radar.
